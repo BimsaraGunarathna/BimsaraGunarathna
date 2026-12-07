@@ -1,6 +1,6 @@
 # Bimsara Gunarathna – Senior DevOps / Platform Engineer
 
-I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also co-founder of [aharoo](https://aharoo.com).
+I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also Founder & Engineer of [aharoo](https://aharoo.com) (since Dec 2026): free MCQ practice and an AI tutor for Sri Lankan school students.
 
 ## What I do
 
@@ -35,5 +35,6 @@ Articles on [Medium](https://medium.com/@bimsara.gunarathna).
 - [autodidacts.dev](https://autodidacts.dev) – main site
 - [LinkedIn](https://www.linkedin.com/in/bimsara-gunarathna)
 - [Medium](https://medium.com/@bimsara.gunarathna)
-- [YouTube](https://www.youtube.com/@SunsetHue)
+- [YouTube (tech)](https://www.youtube.com/@bimsara.gunarathna)
+- [YouTube (travel)](https://www.youtube.com/@SunsetHue)
 - [aharoo](https://aharoo.com)
