@@ -1,6 +1,6 @@
-# Bimsara Gunarathna – Senior DevOps / Platform Engineer
+# Bimsara Gunarathna – Senior DevOps Engineer at Enactor · Founder & Engineer of aharoo
 
-I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also co-founder of [aharoo](https://aharoo.com).
+I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also Founder & Engineer of [aharoo](https://aharoo.com) (since Dec 2026): free MCQ practice and an AI tutor for Sri Lankan school students.
 
 ## What I do
 
@@ -28,12 +28,20 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
-Articles on [Medium](https://medium.com/@bimsara.gunarathna).
+- [How I cut our CI/CD build time from 3 hours to 1 with Jenkins and parallel Maven builds](https://dev.to/bimsaragunarathna/how-i-cut-our-cicd-build-time-from-3-hours-to-1-with-jenkins-and-parallel-maven-builds-175j) (dev.to)
+- [From 5 days to under 2 hours: the self-service Deployment Portal I built at Enactor](https://autodidacts.dev/writing/deployment-portal) (autodidacts.dev)
+- [Running aharoo on $7 to $8 a month: the infrastructure behind it](https://autodidacts.dev/writing/aharoo-infrastructure) (autodidacts.dev)
+- More on [Medium](https://medium.com/@bimsara.gunarathna) and [dev.to](https://dev.to/bimsaragunarathna).
 
 ## Links
 
 - [autodidacts.dev](https://autodidacts.dev) – main site
 - [LinkedIn](https://www.linkedin.com/in/bimsara-gunarathna)
 - [Medium](https://medium.com/@bimsara.gunarathna)
-- [YouTube](https://www.youtube.com/@SunsetHue)
+- [YouTube (tech)](https://www.youtube.com/@bimsara.gunarathna)
+- [YouTube (travel)](https://www.youtube.com/@SunsetHue)
 - [aharoo](https://aharoo.com)
+- [dev.to](https://dev.to/bimsaragunarathna)
+- [X](https://x.com/BimsaraGun)
+- [Facebook](https://www.facebook.com/bimsaragunarathna.devops)
+- [Credly](https://www.credly.com/users/bimsara-gunarathna)
