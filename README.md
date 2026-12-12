@@ -1,6 +1,6 @@
 # Bimsara Gunarathna – Senior DevOps Engineer at Enactor · Founder & Engineer of aharoo
 
-I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also Founder & Engineer of [aharoo](https://aharoo.com) (since Dec 2026): free MCQ practice and an AI tutor for Sri Lankan school students.
+I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Colombo, Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also Founder & Engineer of [aharoo](https://aharoo.com) (since Dec 2026): free MCQ practice and an AI tutor for Sri Lankan school students.
 
 ## What I do
 
@@ -28,9 +28,13 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
+- [One set of Helm charts for EKS and k3s: how we run Kubernetes across 70+ environments](https://dev.to/bimsaragunarathna/one-set-of-helm-charts-for-eks-and-k3s-how-we-run-kubernetes-across-70-environments-27h) (dev.to)
+- [Building a software factory with AI agents](https://dev.to/bimsaragunarathna/building-a-software-factory-with-ai-agents-5560) (dev.to)
 - [How I cut our CI/CD build time from 3 hours to 1 with Jenkins and parallel Maven builds](https://dev.to/bimsaragunarathna/how-i-cut-our-cicd-build-time-from-3-hours-to-1-with-jenkins-and-parallel-maven-builds-175j) (dev.to)
 - [From 5 days to under 2 hours: the self-service Deployment Portal I built at Enactor](https://autodidacts.dev/writing/deployment-portal) (autodidacts.dev)
 - [Running aharoo on $7 to $8 a month: the infrastructure behind it](https://autodidacts.dev/writing/aharoo-infrastructure) (autodidacts.dev)
+- [Remote Java debugging for any Docker image](https://autodidacts.dev/writing/remote-debugging-java-docker) (autodidacts.dev)
+- [Moving regression testing to a nightly Jenkins job](https://autodidacts.dev/writing/nightly-regression-jenkins) (autodidacts.dev)
 - More on [Medium](https://medium.com/@bimsara.gunarathna) and [dev.to](https://dev.to/bimsaragunarathna).
 
 ## Links
@@ -45,3 +49,4 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 - [X](https://x.com/BimsaraGun)
 - [Facebook](https://www.facebook.com/bimsaragunarathna.devops)
 - [Credly](https://www.credly.com/users/bimsara-gunarathna)
+- [Peerlist](https://peerlist.io/bimsara)
