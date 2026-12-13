@@ -29,6 +29,7 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 ## Writing
 
 - [One set of Helm charts for EKS and k3s: how we run Kubernetes across 70+ environments](https://dev.to/bimsaragunarathna/one-set-of-helm-charts-for-eks-and-k3s-how-we-run-kubernetes-across-70-environments-27h) (dev.to)
+- [Hardened Docker base images: what CIS benchmarks change and where to apply them](https://dev.to/bimsaragunarathna/hardened-docker-base-images-what-cis-benchmarks-change-and-where-to-apply-them-831) (dev.to)
 - [Building a software factory with AI agents](https://dev.to/bimsaragunarathna/building-a-software-factory-with-ai-agents-5560) (dev.to)
 - [How I cut our CI/CD build time from 3 hours to 1 with Jenkins and parallel Maven builds](https://dev.to/bimsaragunarathna/how-i-cut-our-cicd-build-time-from-3-hours-to-1-with-jenkins-and-parallel-maven-builds-175j) (dev.to)
 - [From 5 days to under 2 hours: the self-service Deployment Portal I built at Enactor](https://autodidacts.dev/writing/deployment-portal) (autodidacts.dev)
