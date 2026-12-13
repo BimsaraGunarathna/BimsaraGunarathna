@@ -28,6 +28,7 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
+- [Trivy in CI: scanning container images for vulnerabilities to stay PCI DSS compliant](https://dev.to/bimsaragunarathna/trivy-in-ci-scanning-container-images-for-vulnerabilities-to-stay-pci-dss-compliant-4nf2) (dev.to)
 - [One set of Helm charts for EKS and k3s: how we run Kubernetes across 70+ environments](https://dev.to/bimsaragunarathna/one-set-of-helm-charts-for-eks-and-k3s-how-we-run-kubernetes-across-70-environments-27h) (dev.to)
 - [Hardened Docker base images: what CIS benchmarks change and where to apply them](https://dev.to/bimsaragunarathna/hardened-docker-base-images-what-cis-benchmarks-change-and-where-to-apply-them-831) (dev.to)
 - [Building a software factory with AI agents](https://dev.to/bimsaragunarathna/building-a-software-factory-with-ai-agents-5560) (dev.to)
