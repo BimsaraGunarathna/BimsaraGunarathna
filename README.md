@@ -28,6 +28,7 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
+- [Stateless services with Redis: scaling two parts of a Java modular monolith on their own](https://dev.to/bimsaragunarathna/stateless-services-with-redis-scaling-two-parts-of-a-java-modular-monolith-on-their-own-185k) (dev.to)
 - [Handing over GitOps on EKS: teaching customer teams Helm and Argo CD so they deploy on their own](https://dev.to/bimsaragunarathna/handing-over-gitops-on-eks-teaching-customer-teams-helm-and-argo-cd-so-they-deploy-on-their-own-322h) (dev.to)
 - [Trivy in CI: scanning container images for vulnerabilities to stay PCI DSS compliant](https://dev.to/bimsaragunarathna/trivy-in-ci-scanning-container-images-for-vulnerabilities-to-stay-pci-dss-compliant-4nf2) (dev.to)
 - [One set of Helm charts for EKS and k3s: how we run Kubernetes across 70+ environments](https://dev.to/bimsaragunarathna/one-set-of-helm-charts-for-eks-and-k3s-how-we-run-kubernetes-across-70-environments-27h) (dev.to)
