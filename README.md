@@ -44,6 +44,7 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 ## Links
 
 - [autodidacts.dev](https://autodidacts.dev) – main site
+- [Photos](https://autodidacts.dev/photos) on autodidacts.dev
 - [LinkedIn](https://www.linkedin.com/in/bimsara-gunarathna)
 - [Medium](https://medium.com/@bimsara.gunarathna)
 - [YouTube (DevOps Shorts)](https://www.youtube.com/@bimsaragunarathna.devops)
@@ -57,3 +58,11 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 - [Credly](https://www.credly.com/users/bimsara-gunarathna)
 - [Peerlist](https://peerlist.io/bimsara)
 - [Himalayas](https://himalayas.app/@bimsaragunarathna)
+
+## Photos
+
+- [Photos of me](https://autodidacts.dev/photos) on autodidacts.dev
+- [At the Enactor 2025 event, Arunalu Lake Front](https://www.instagram.com/bimsara.gunarathna/p/DI89_OePieD/) (Instagram)
+- [On a hike, sitting on a rock above the hills](https://www.instagram.com/bimsara.gunarathna/p/DH-G90YtPuh/) (Instagram)
+- [Cycling in Galle Fort at night](https://www.instagram.com/bimsara.gunarathna/p/DH8GJmDNY64/) (Instagram)
+- [With a surfboard at Arugam Bay](https://www.instagram.com/bimsara.gunarathna/p/DEkukKZtRD8/) (Instagram)
