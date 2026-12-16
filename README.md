@@ -28,6 +28,19 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
+- [Auditing AWS RDS costs across 43 accounts and 13 regions](https://autodidacts.dev/writing/aws-rds-cost-audit-gp2-graviton) (autodidacts.dev)
+- [Multi-account AWS security baseline across 43 accounts and 108 VPCs with Terraform plan assertions](https://autodidacts.dev/writing/aws-org-security-baseline-plan-assertions) (autodidacts.dev)
+- [Safe defaults as a platform feature: DB health checks, READ-COMMITTED and parameter parity](https://autodidacts.dev/writing/safe-platform-defaults-database) (autodidacts.dev)
+- [Rescuing a legacy Java test suite with native TestNG, HSQLDB MySQL mode and JaCoCo](https://autodidacts.dev/writing/rescuing-java-test-suite-testng) (autodidacts.dev)
+- [Trust boundaries for infra AI agents: read-only by default, veto-validated and human-gated](https://autodidacts.dev/writing/trust-boundaries-infra-ai-agents) (autodidacts.dev)
+- [Shared Claude Code skills and read-only MCPs for a platform team with direnv](https://autodidacts.dev/writing/shared-claude-code-skills-mcp) (autodidacts.dev)
+- [Automating AWS EBS snapshot lifecycle and orphan cleanup across accounts](https://autodidacts.dev/writing/aws-ebs-snapshot-lifecycle-automation) (autodidacts.dev)
+- [Replacing hand-built Proxmox VM templates with Packer, x86-64-v3 and offline goss checks](https://autodidacts.dev/writing/packer-proxmox-vm-templates) (autodidacts.dev)
+- [Upgrading 7 production MariaDB databases to 10.11.16 LTS with customer KMS encryption](https://autodidacts.dev/writing/mariadb-fleet-upgrade-encryption) (autodidacts.dev)
+- [Container logging that survives a 28-hour outage: fluent-bit disk buffers and startup order](https://autodidacts.dev/writing/fluent-bit-disk-buffers-logging) (autodidacts.dev)
+- [What a platform team actually does: one portal, 7 production and 70+ test environments](https://autodidacts.dev/writing/platform-team-work) (autodidacts.dev)
+- [Building an internal developer platform under TDD: Spring Boot, Python and React](https://medium.com/@bimsara.gunarathna/building-an-internal-developer-platform-under-tdd-spring-boot-python-and-react-482a917bfe84) (Medium)
+- [Day 2 for 70+ environments: patching, upgrades and data seeding through one DevOps portal](https://dev.to/bimsaragunarathna/day-2-for-70-environments-patching-upgrades-and-data-seeding-through-one-devops-portal-1me3) (dev.to)
 - [Stateless services with Redis: scaling two parts of a Java modular monolith on their own](https://dev.to/bimsaragunarathna/stateless-services-with-redis-scaling-two-parts-of-a-java-modular-monolith-on-their-own-185k) (dev.to)
 - [Handing over GitOps on EKS: teaching customer teams Helm and Argo CD so they deploy on their own](https://dev.to/bimsaragunarathna/handing-over-gitops-on-eks-teaching-customer-teams-helm-and-argo-cd-so-they-deploy-on-their-own-322h) (dev.to)
 - [Trivy in CI: scanning container images for vulnerabilities to stay PCI DSS compliant](https://dev.to/bimsaragunarathna/trivy-in-ci-scanning-container-images-for-vulnerabilities-to-stay-pci-dss-compliant-4nf2) (dev.to)
@@ -44,6 +57,8 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 ## Links
 
 - [autodidacts.dev](https://autodidacts.dev) – main site
+- [CV](https://autodidacts.dev/cv) on autodidacts.dev
+- [Posts](https://autodidacts.dev/#posts) on autodidacts.dev
 - [Photos](https://autodidacts.dev/photos) on autodidacts.dev
 - [LinkedIn](https://www.linkedin.com/in/bimsara-gunarathna)
 - [Medium](https://medium.com/@bimsara.gunarathna)
@@ -66,3 +81,18 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 - [On a hike, sitting on a rock above the hills](https://www.instagram.com/bimsara.gunarathna/p/DH-G90YtPuh/) (Instagram)
 - [Cycling in Galle Fort at night](https://www.instagram.com/bimsara.gunarathna/p/DH8GJmDNY64/) (Instagram)
 - [With a surfboard at Arugam Bay](https://www.instagram.com/bimsara.gunarathna/p/DEkukKZtRD8/) (Instagram)
+
+## Posts
+
+Illustrated DevOps and platform engineering notes on my work Facebook Page and Instagram (full list at [autodidacts.dev/#posts](https://autodidacts.dev/#posts)):
+
+- [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhBFc-DhZZB/))
+- [Multi-account AWS security baseline across 43 accounts and 108 VPCs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhA3scnhrEk/))
+- [Rescuing a legacy Java test suite with TestNG](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankabefore-add/122098246653586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhApy3fhS3w/))
+- [Trust boundaries for infrastructure AI agents](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankado-not-ask/122098140561586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAcLZUhXaa/))
+- [Shared Claude Code skills and read-only MCPs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-every/122098052943586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAOYbnB_cs/))
+- [One set of Helm charts for AWS EKS and k3s on Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankasame-helm-/122097966237586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAAmQhh2Hg/))
+- [Trivy container vulnerability scanning in CI for PCI DSS](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankaa-ci-pipel/122097842343586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_k-PsBwn-/))
+- [Monitoring Kubernetes pods with Prometheus, Grafana and ELK](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankazabbix-wat/122097787137586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_XKbthRkm/))
+- [CKAD and AWS Solutions Architect exam topics at work](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhere-two-/122097742899586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_JFQMhwAc/))
+- [Five migration steps for moving 50+ environments from AWS to Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-we-mo/122097050277586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg9HgKMh4z6/))
