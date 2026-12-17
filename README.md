@@ -84,7 +84,16 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Posts
 
-Illustrated DevOps and platform engineering notes on my work Facebook Page and Instagram (full list at [autodidacts.dev/#posts](https://autodidacts.dev/#posts)):
+Illustrated DevOps and platform engineering notes and short Reels on my work Facebook Page and Instagram (full list at [autodidacts.dev/#posts](https://autodidacts.dev/#posts)):
+
+### Reels
+
+- [CKAD or AWS Solutions Architect first?](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCInBthgJL/) ([Facebook Reel](https://www.facebook.com/reel/2602571796836435))
+- [Moving 50+ test environments off AWS to Proxmox](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCIchmBQ4e/) ([Facebook Reel](https://www.facebook.com/reel/1713220266825874))
+- [From 5 engineer-days to under 2 hours with the Deployment Portal](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCIzwRh33-/) ([Facebook Reel](https://www.facebook.com/reel/1564538222211594))
+- [Handing EKS, Helm and Argo CD over to customer teams](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCI-2SBS91/) ([Facebook Reel](https://www.facebook.com/reel/1531608282224139))
+
+### Illustrated notes
 
 - [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhBFc-DhZZB/))
 - [Multi-account AWS security baseline across 43 accounts and 108 VPCs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhA3scnhrEk/))
@@ -96,3 +105,4 @@ Illustrated DevOps and platform engineering notes on my work Facebook Page and I
 - [Monitoring Kubernetes pods with Prometheus, Grafana and ELK](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankazabbix-wat/122097787137586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_XKbthRkm/))
 - [CKAD and AWS Solutions Architect exam topics at work](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhere-two-/122097742899586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_JFQMhwAc/))
 - [Five migration steps for moving 50+ environments from AWS to Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-we-mo/122097050277586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg9HgKMh4z6/))
+- [Building an internal developer platform under TDD](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg8IGeAh520/) (Instagram)
