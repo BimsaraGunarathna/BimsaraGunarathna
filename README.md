@@ -1,4 +1,6 @@
-# Bimsara Gunarathna – Senior DevOps Engineer at Enactor · Founder & Engineer of aharoo
+# Bimsara Gunarathna - Senior DevOps Engineer at Enactor · Founder & Engineer of aharoo
+
+<img src="bimsara-gunarathna-senior-devops-engineer-enactor-colombo-sri-lanka.jpg" alt="Bimsara Gunarathna, Senior DevOps Engineer at Enactor, Colombo, Sri Lanka" width="220" />
 
 I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor Ltd, based in Colombo, Sri Lanka. I'm a Platform Engineer with 5+ years of experience building self-service Internal Developer Platforms. I'm also [Founder & Engineer of aharoo](https://aharoo.com/contact) (since Dec 2026): free MCQ practice and an AI tutor for Sri Lankan school students ([about aharoo](https://aharoo.com/about)).
 
@@ -16,15 +18,15 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Certifications
 
-- AWS Certified Solutions Architect – Associate (Dec 2024)
+- AWS Certified Solutions Architect - Associate (Dec 2024)
 - Certified Kubernetes Application Developer, CKAD (Mar 2024)
 
 ## Featured repos
 
-- [aws-web-stack](https://github.com/BimsaraGunarathna/aws-web-stack) – Terraform on AWS: auto-scaling Nginx behind an ALB, RDS PostgreSQL, tiered security groups, Secrets Manager via VPC endpoints.
-- [aws-ha-web-stack](https://github.com/BimsaraGunarathna/aws-ha-web-stack) – Terraform on AWS: highly available Nginx ASG behind an ALB, RDS PostgreSQL, remote S3 state, CloudWatch alarm and dashboard.
-- [ubuntu-core-image](https://github.com/BimsaraGunarathna/ubuntu-core-image) – Packer templates for Ubuntu 22.04 images with Docker, built as AWS AMIs and Proxmox templates.
-- [DevWS](https://github.com/BimsaraGunarathna/DevWS) – My workspace configs, including Neovim (Lua).
+- [aws-web-stack](https://github.com/BimsaraGunarathna/aws-web-stack) - Terraform on AWS: auto-scaling Nginx behind an ALB, RDS PostgreSQL, tiered security groups, Secrets Manager via VPC endpoints.
+- [aws-ha-web-stack](https://github.com/BimsaraGunarathna/aws-ha-web-stack) - Terraform on AWS: highly available Nginx ASG behind an ALB, RDS PostgreSQL, remote S3 state, CloudWatch alarm and dashboard.
+- [ubuntu-core-image](https://github.com/BimsaraGunarathna/ubuntu-core-image) - Packer templates for Ubuntu 22.04 images with Docker, built as AWS AMIs and Proxmox templates.
+- [DevWS](https://github.com/BimsaraGunarathna/DevWS) - My workspace configs, including Neovim (Lua).
 
 ## Writing
 
@@ -56,7 +58,7 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Links
 
-- [autodidacts.dev](https://autodidacts.dev) – main site
+- [autodidacts.dev](https://autodidacts.dev) - main site
 - [CV](https://autodidacts.dev/cv) on autodidacts.dev
 - [Posts](https://autodidacts.dev/#posts) on autodidacts.dev
 - [Photos](https://autodidacts.dev/photos) on autodidacts.dev
