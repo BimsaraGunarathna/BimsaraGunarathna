@@ -78,6 +78,8 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 - [Substack](https://substack.com/@bimsaragunarathna)
 - [Crunchbase](https://www.crunchbase.com/person/bimsara-gunarathna)
 - [Gravatar](https://gravatar.com/bimsaragunarathna)
+- [About.me](https://about.me/bimsaragunarathna)
+- [SpeakerDeck](https://speakerdeck.com/bimsaragunarathna)
 
 ## Photos
 
