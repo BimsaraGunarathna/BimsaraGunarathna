@@ -30,16 +30,16 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
-- [Auditing AWS RDS costs across 43 accounts and 13 regions](https://autodidacts.dev/writing/aws-rds-cost-audit-gp2-graviton) (autodidacts.dev)
-- [Multi-account AWS security baseline across 43 accounts and 108 VPCs with Terraform plan assertions](https://autodidacts.dev/writing/aws-org-security-baseline-plan-assertions) (autodidacts.dev)
+- [How to audit AWS RDS costs: storage tiers, Graviton moves and checking your own math](https://autodidacts.dev/writing/aws-rds-cost-audit-gp2-graviton) (autodidacts.dev)
+- [Multi-account AWS security baseline with Terraform plan-time assertions](https://autodidacts.dev/writing/aws-org-security-baseline-plan-assertions) (autodidacts.dev)
 - [Safe defaults as a platform feature: DB health checks, READ-COMMITTED and parameter parity](https://autodidacts.dev/writing/safe-platform-defaults-database) (autodidacts.dev)
 - [Rescuing a legacy Java test suite with native TestNG, HSQLDB MySQL mode and JaCoCo](https://autodidacts.dev/writing/rescuing-java-test-suite-testng) (autodidacts.dev)
 - [Trust boundaries for infra AI agents: read-only by default, veto-validated and human-gated](https://autodidacts.dev/writing/trust-boundaries-infra-ai-agents) (autodidacts.dev)
 - [Shared Claude Code skills and read-only MCPs for a platform team with direnv](https://autodidacts.dev/writing/shared-claude-code-skills-mcp) (autodidacts.dev)
 - [Automating AWS EBS snapshot lifecycle and orphan cleanup across accounts](https://autodidacts.dev/writing/aws-ebs-snapshot-lifecycle-automation) (autodidacts.dev)
 - [Replacing hand-built Proxmox VM templates with Packer, x86-64-v3 and offline goss checks](https://autodidacts.dev/writing/packer-proxmox-vm-templates) (autodidacts.dev)
-- [Upgrading 7 production MariaDB databases to 10.11.16 LTS with customer KMS encryption](https://autodidacts.dev/writing/mariadb-fleet-upgrade-encryption) (autodidacts.dev)
-- [Container logging that survives a 28-hour outage: fluent-bit disk buffers and startup order](https://autodidacts.dev/writing/fluent-bit-disk-buffers-logging) (autodidacts.dev)
+- [Upgrading MariaDB on Amazon RDS: storage checks, customer KMS encryption and data fingerprints](https://autodidacts.dev/writing/mariadb-fleet-upgrade-encryption) (autodidacts.dev)
+- [Container logging that survives a log store outage: fluent-bit disk buffers and startup order](https://autodidacts.dev/writing/fluent-bit-disk-buffers-logging) (autodidacts.dev)
 - [What a platform team actually does: one portal, 7 production and 70+ test environments](https://autodidacts.dev/writing/platform-team-work) (autodidacts.dev)
 - [Building an internal developer platform under TDD: Spring Boot, Python and React](https://medium.com/@bimsara.gunarathna/building-an-internal-developer-platform-under-tdd-spring-boot-python-and-react-482a917bfe84) (Medium)
 - [Day 2 for 70+ environments: patching, upgrades and data seeding through one DevOps portal](https://dev.to/bimsaragunarathna/day-2-for-70-environments-patching-upgrades-and-data-seeding-through-one-devops-portal-1me3) (dev.to)
@@ -98,7 +98,7 @@ Illustrated DevOps and platform engineering notes and short Reels on my work Fac
 ### Illustrated notes
 
 - [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhBFc-DhZZB/))
-- [Multi-account AWS security baseline across 43 accounts and 108 VPCs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhA3scnhrEk/))
+- [Multi-account AWS security baseline with Terraform plan assertions](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhA3scnhrEk/))
 - [Rescuing a legacy Java test suite with TestNG](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankabefore-add/122098246653586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhApy3fhS3w/))
 - [Trust boundaries for infrastructure AI agents](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankado-not-ask/122098140561586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAcLZUhXaa/))
 - [Shared Claude Code skills and read-only MCPs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-every/122098052943586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAOYbnB_cs/))
