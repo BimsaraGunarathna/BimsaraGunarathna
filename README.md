@@ -91,15 +91,12 @@ Illustrated DevOps and platform engineering notes and short Reels on my work Fac
 ### Reels
 
 - [CKAD or AWS Solutions Architect first?](https://www.instagram.com/reel/DhCInBthgJL/) ([Facebook Reel](https://www.facebook.com/reel/2602571796836435))
-- [Moving 50+ test environments off AWS to Proxmox](https://www.instagram.com/reel/DhCIchmBQ4e/) ([Facebook Reel](https://www.facebook.com/reel/1713220266825874))
 - [From 5 engineer-days to under 2 hours with the Deployment Portal](https://www.instagram.com/reel/DhCIzwRh33-/) ([Facebook Reel](https://www.facebook.com/reel/1564538222211594))
 - [Handing EKS, Helm and Argo CD over to customer teams](https://www.instagram.com/reel/DhCI-2SBS91/) ([Facebook Reel](https://www.facebook.com/reel/1531608282224139))
 
 ### Illustrated notes
 
 - [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/p/DhBFc-DhZZB/))
-- [Multi-account AWS security baseline with Terraform plan assertions](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/p/DhA3scnhrEk/))
-- [Rescuing a legacy Java test suite with TestNG](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankabefore-add/122098246653586504/) ([Instagram](https://www.instagram.com/p/DhApy3fhS3w/))
 - [Trust boundaries for infrastructure AI agents](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankado-not-ask/122098140561586504/) ([Instagram](https://www.instagram.com/p/DhAcLZUhXaa/))
 - [Shared Claude Code skills and read-only MCPs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-every/122098052943586504/) ([Instagram](https://www.instagram.com/p/DhAOYbnB_cs/))
 - [One set of Helm charts for AWS EKS and k3s on Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankasame-helm-/122097966237586504/) ([Instagram](https://www.instagram.com/p/DhAAmQhh2Hg/))
