@@ -75,6 +75,9 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 - [Credly](https://www.credly.com/users/bimsara-gunarathna)
 - [Peerlist](https://peerlist.io/bimsara)
 - [Himalayas](https://himalayas.app/@bimsaragunarathna)
+- [Substack](https://substack.com/@bimsaragunarathna)
+- [Crunchbase](https://www.crunchbase.com/person/bimsara-gunarathna)
+- [Gravatar](https://gravatar.com/bimsaragunarathna)
 
 ## Photos
 
