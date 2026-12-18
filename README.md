@@ -79,10 +79,10 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 ## Photos
 
 - [Photos of me](https://autodidacts.dev/photos) on autodidacts.dev
-- [At the Enactor 2025 event, Arunalu Lake Front](https://www.instagram.com/bimsara.gunarathna/p/DI89_OePieD/) (Instagram)
-- [On a hike, sitting on a rock above the hills](https://www.instagram.com/bimsara.gunarathna/p/DH-G90YtPuh/) (Instagram)
-- [Cycling in Galle Fort at night](https://www.instagram.com/bimsara.gunarathna/p/DH8GJmDNY64/) (Instagram)
-- [With a surfboard at Arugam Bay](https://www.instagram.com/bimsara.gunarathna/p/DEkukKZtRD8/) (Instagram)
+- [At the Enactor 2025 event, Arunalu Lake Front](https://www.instagram.com/p/DI89_OePieD/) (Instagram)
+- [On a hike, sitting on a rock above the hills](https://www.instagram.com/p/DH-G90YtPuh/) (Instagram)
+- [Cycling in Galle Fort at night](https://www.instagram.com/p/DH8GJmDNY64/) (Instagram)
+- [With a surfboard at Arugam Bay](https://www.instagram.com/p/DEkukKZtRD8/) (Instagram)
 
 ## Posts
 
@@ -90,21 +90,21 @@ Illustrated DevOps and platform engineering notes and short Reels on my work Fac
 
 ### Reels
 
-- [CKAD or AWS Solutions Architect first?](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCInBthgJL/) ([Facebook Reel](https://www.facebook.com/reel/2602571796836435))
-- [Moving 50+ test environments off AWS to Proxmox](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCIchmBQ4e/) ([Facebook Reel](https://www.facebook.com/reel/1713220266825874))
-- [From 5 engineer-days to under 2 hours with the Deployment Portal](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCIzwRh33-/) ([Facebook Reel](https://www.facebook.com/reel/1564538222211594))
-- [Handing EKS, Helm and Argo CD over to customer teams](https://www.instagram.com/bimsara.gunarathna.devops/reel/DhCI-2SBS91/) ([Facebook Reel](https://www.facebook.com/reel/1531608282224139))
+- [CKAD or AWS Solutions Architect first?](https://www.instagram.com/reel/DhCInBthgJL/) ([Facebook Reel](https://www.facebook.com/reel/2602571796836435))
+- [Moving 50+ test environments off AWS to Proxmox](https://www.instagram.com/reel/DhCIchmBQ4e/) ([Facebook Reel](https://www.facebook.com/reel/1713220266825874))
+- [From 5 engineer-days to under 2 hours with the Deployment Portal](https://www.instagram.com/reel/DhCIzwRh33-/) ([Facebook Reel](https://www.facebook.com/reel/1564538222211594))
+- [Handing EKS, Helm and Argo CD over to customer teams](https://www.instagram.com/reel/DhCI-2SBS91/) ([Facebook Reel](https://www.facebook.com/reel/1531608282224139))
 
 ### Illustrated notes
 
-- [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhBFc-DhZZB/))
-- [Multi-account AWS security baseline with Terraform plan assertions](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhA3scnhrEk/))
-- [Rescuing a legacy Java test suite with TestNG](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankabefore-add/122098246653586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhApy3fhS3w/))
-- [Trust boundaries for infrastructure AI agents](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankado-not-ask/122098140561586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAcLZUhXaa/))
-- [Shared Claude Code skills and read-only MCPs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-every/122098052943586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAOYbnB_cs/))
-- [One set of Helm charts for AWS EKS and k3s on Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankasame-helm-/122097966237586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/DhAAmQhh2Hg/))
-- [Trivy container vulnerability scanning in CI for PCI DSS](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankaa-ci-pipel/122097842343586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_k-PsBwn-/))
-- [Monitoring Kubernetes pods with Prometheus, Grafana and ELK](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankazabbix-wat/122097787137586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_XKbthRkm/))
-- [CKAD and AWS Solutions Architect exam topics at work](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhere-two-/122097742899586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg_JFQMhwAc/))
-- [Five migration steps for moving 50+ environments from AWS to Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-we-mo/122097050277586504/) ([Instagram](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg9HgKMh4z6/))
-- [Building an internal developer platform under TDD](https://www.instagram.com/bimsara.gunarathna.devops/p/Dg8IGeAh520/) (Instagram)
+- [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/p/DhBFc-DhZZB/))
+- [Multi-account AWS security baseline with Terraform plan assertions](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankarolling-ou/122098330647586504/) ([Instagram](https://www.instagram.com/p/DhA3scnhrEk/))
+- [Rescuing a legacy Java test suite with TestNG](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankabefore-add/122098246653586504/) ([Instagram](https://www.instagram.com/p/DhApy3fhS3w/))
+- [Trust boundaries for infrastructure AI agents](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankado-not-ask/122098140561586504/) ([Instagram](https://www.instagram.com/p/DhAcLZUhXaa/))
+- [Shared Claude Code skills and read-only MCPs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-every/122098052943586504/) ([Instagram](https://www.instagram.com/p/DhAOYbnB_cs/))
+- [One set of Helm charts for AWS EKS and k3s on Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankasame-helm-/122097966237586504/) ([Instagram](https://www.instagram.com/p/DhAAmQhh2Hg/))
+- [Trivy container vulnerability scanning in CI for PCI DSS](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankaa-ci-pipel/122097842343586504/) ([Instagram](https://www.instagram.com/p/Dg_k-PsBwn-/))
+- [Monitoring Kubernetes pods with Prometheus, Grafana and ELK](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankazabbix-wat/122097787137586504/) ([Instagram](https://www.instagram.com/p/Dg_XKbthRkm/))
+- [CKAD and AWS Solutions Architect exam topics at work](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lanka-where-two/122097742899586504/) ([Instagram](https://www.instagram.com/p/Dg_JFQMhwAc/))
+- [Five migration steps for moving 50+ environments from AWS to Proxmox](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-we-mo/122097050277586504/) ([Instagram](https://www.instagram.com/p/Dg9HgKMh4z6/))
+- [Building an internal developer platform under TDD](https://www.instagram.com/p/Dg8IGeAh520/) (Instagram)
