@@ -101,6 +101,7 @@ Illustrated DevOps and platform engineering notes and short Reels on my work Fac
 
 ### Illustrated notes
 
+- [Platform engineering across 7 production and 70+ test environments](https://www.instagram.com/p/DhCzpzuBiqH/) (Instagram)
 - [Safe defaults as a platform feature](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankanobody-rea/122098409499586504/) ([Instagram](https://www.instagram.com/p/DhBFc-DhZZB/))
 - [Trust boundaries for infrastructure AI agents](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankado-not-ask/122098140561586504/) ([Instagram](https://www.instagram.com/p/DhAcLZUhXaa/))
 - [Shared Claude Code skills and read-only MCPs](https://www.facebook.com/bimsaragunarathna.devops/posts/bimsara-gunarathna-senior-devops-engineer-at-enactor-colombo-sri-lankawhen-every/122098052943586504/) ([Instagram](https://www.instagram.com/p/DhAOYbnB_cs/))
