@@ -30,6 +30,7 @@ Kubernetes · AWS · Terraform · Helm · CI/CD · GitOps · Java · Python · G
 
 ## Writing
 
+- [From Matara to Colombo: moving from software engineering to platform engineering](https://medium.com/@bimsara.gunarathna/from-matara-to-colombo-moving-from-software-engineering-to-platform-engineering-ab6005b20884) (Medium)
 - [How to audit AWS RDS costs: storage tiers, Graviton moves and checking your own math](https://autodidacts.dev/writing/aws-rds-cost-audit-gp2-graviton) (autodidacts.dev)
 - [Multi-account AWS security baseline with Terraform plan-time assertions](https://autodidacts.dev/writing/aws-org-security-baseline-plan-assertions) (autodidacts.dev)
 - [Safe defaults as a platform feature: DB health checks, READ-COMMITTED and parameter parity](https://autodidacts.dev/writing/safe-platform-defaults-database) (autodidacts.dev)
