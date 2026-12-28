@@ -21,7 +21,7 @@ I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering tea
 - [Building a Self-Service Deployment Portal](https://autodidacts.dev/writing/deployment-portal) (autodidacts.dev)
 - [Building an internal developer platform under TDD: Spring Boot, Python and React](https://medium.com/@bimsara.gunarathna/building-an-internal-developer-platform-under-tdd-spring-boot-python-and-react-482a917bfe84) (Medium)
 - [From Matara to Colombo: moving from software engineering to platform engineering](https://medium.com/@bimsara.gunarathna/from-matara-to-colombo-moving-from-software-engineering-to-platform-engineering-ab6005b20884) (Medium)
-- [Remote Debugging Java Services in Docker](https://www.youtube.com/watch?v=PFq7CG_ngDs) (YouTube)
+- [Remote Debugging Java Services in Docker](https://www.youtube.com/watch?v=PFq7CG_ngDs) (YouTube) and [slide deck](https://www.slideshare.net/slideshow/remote-debugging-java-services-in-docker-bimsara-gunarathna-senior-devops-engineer-colombo/289699270) (SlideShare)
 - [Kubernetes Probes for Spring Boot](https://www.youtube.com/watch?v=DipkMVRd7dU) (YouTube) and [slide deck](https://speakerdeck.com/bimsara/bimsara-gunarathna-kubernetes-probes-spring-boot) (Speaker Deck)
 
 ## Elsewhere
