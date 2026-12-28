@@ -16,18 +16,23 @@ I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering tea
 - [aharoo](https://aharoo.com/contact): Free MCQ practice and AI tutoring platform for Sri Lankan school students.
 - [autodidacts.dev](https://autodidacts.dev/): Personal engineering site covering platform engineering, Kubernetes, and AWS.
 
-## Selected Writing
+## Selected Writing & Talks
 
 - [Building a Self-Service Deployment Portal](https://autodidacts.dev/writing/deployment-portal) (autodidacts.dev)
 - [Building an internal developer platform under TDD: Spring Boot, Python and React](https://medium.com/@bimsara.gunarathna/building-an-internal-developer-platform-under-tdd-spring-boot-python-and-react-482a917bfe84) (Medium)
 - [From Matara to Colombo: moving from software engineering to platform engineering](https://medium.com/@bimsara.gunarathna/from-matara-to-colombo-moving-from-software-engineering-to-platform-engineering-ab6005b20884) (Medium)
+- [Remote Debugging Java Services in Docker](https://www.youtube.com/watch?v=PFq7CG_ngDs) (YouTube)
+- [Kubernetes Probes for Spring Boot](https://www.youtube.com/watch?v=DipkMVRd7dU) (YouTube) and [slide deck](https://speakerdeck.com/bimsara/bimsara-gunarathna-kubernetes-probes-spring-boot) (Speaker Deck)
 
 ## Elsewhere
 
 - [autodidacts.dev](https://autodidacts.dev/)
 - [bimsaragunarathna.github.io](https://bimsaragunarathna.github.io/)
+- [bimsaragunarathna.art](https://bimsaragunarathna.art/)
 - [LinkedIn](https://www.linkedin.com/in/bimsara-gunarathna)
 - [Medium](https://medium.com/@bimsara.gunarathna)
+- [Hashnode](https://hashnode.com/@bimsaragunarathna)
+- [Speaker Deck](https://speakerdeck.com/bimsara)
 - [YouTube (@bimsaragunarathna.devops)](https://www.youtube.com/@bimsaragunarathna.devops)
 - [Flickr](https://www.flickr.com/photos/205281897@N04/)
 - [aharoo](https://aharoo.com/contact)
