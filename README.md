@@ -24,6 +24,7 @@ I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering tea
 - [Remote Debugging Java Services in Docker](https://www.youtube.com/watch?v=PFq7CG_ngDs) (YouTube) and [slide deck](https://www.slideshare.net/slideshow/remote-debugging-java-services-in-docker-bimsara-gunarathna-senior-devops-engineer-colombo/289699270) (SlideShare)
 - [Kubernetes Probes for Spring Boot](https://www.youtube.com/watch?v=DipkMVRd7dU) (YouTube)
 - [AWS VPC Endpoints with Terraform](https://www.youtube.com/watch?v=fmExFaUUrx4) (YouTube) and [slide deck](https://speakerdeck.com/bimsaragunarathna/bimsara-gunarathna-aws-vpc-endpoints-terraform-4x5) (Speaker Deck)
+- [Stateless Microservices with Redis](https://www.youtube.com/watch?v=Q13Ay-q8bAc) (YouTube)
 
 ## Elsewhere
 
