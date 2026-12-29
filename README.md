@@ -29,6 +29,7 @@ I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering tea
 
 - [autodidacts.dev](https://autodidacts.dev/)
 - [bimsaragunarathna.github.io](https://bimsaragunarathna.github.io/)
+- [bimsaragunarathna.gitlab.io](https://bimsaragunarathna.gitlab.io/)
 - [bimsaragunarathna.art](https://bimsaragunarathna.art/)
 - [LinkedIn](https://www.linkedin.com/in/bimsara-gunarathna)
 - [Medium](https://medium.com/@bimsara.gunarathna)
