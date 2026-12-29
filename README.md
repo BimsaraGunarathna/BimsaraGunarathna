@@ -2,7 +2,7 @@
 
 **Senior DevOps Engineer at Enactor · Founder & Engineer of aharoo · Colombo, Sri Lanka**
 
-<img src="bimsara-gunarathna-colombo.jpg" alt="Portrait of Bimsara Gunarathna, Senior DevOps Engineer at Enactor in Colombo, Sri Lanka" width="220" height="220" />
+<img src="https://raw.githubusercontent.com/BimsaraGunarathna/BimsaraGunarathna/main/bimsara-gunarathna-colombo.jpg" alt="Portrait of Bimsara Gunarathna, Senior DevOps Engineer at Enactor in Colombo, Sri Lanka" width="400" height="400" />
 
 I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering team at Enactor in Colombo, Sri Lanka. I build self-service Internal Developer Platforms and infrastructure automation with Kubernetes, AWS, Terraform, Helm, and CI/CD pipelines. Outside my day job, I'm the Founder & Engineer of aharoo, a free MCQ practice and AI tutoring platform for Sri Lankan school students.
 
