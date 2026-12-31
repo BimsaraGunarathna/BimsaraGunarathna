@@ -39,5 +39,6 @@ I'm Bimsara Gunarathna, a Senior DevOps Engineer on the Platform Engineering tea
 - [Speaker Deck](https://speakerdeck.com/bimsaragunarathna)
 - [GitLab](https://gitlab.com/bimsaragunarathna)
 - [YouTube (@bimsaragunarathna.devops)](https://www.youtube.com/@bimsaragunarathna.devops)
+- [TikTok (@bimsara.gunarathna)](https://www.tiktok.com/@bimsara.gunarathna)
 - [Flickr](https://www.flickr.com/photos/205281897@N04/)
 - [aharoo](https://aharoo.com/contact)
